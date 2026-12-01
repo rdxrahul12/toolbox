@@ -6,6 +6,26 @@
 
 * **grid:** keep equal single-column sort values in source order instead of inheriting the previous sort order ([#711](https://github.com/OysteinAmundsen/toolbox/issues/711)).
 
+## [3.12.6](https://github.com/OysteinAmundsen/toolbox/compare/grid-3.12.5...grid-3.12.6) (2026-12-01)
+
+
+### Bug Fixes
+
+* **grid/shell:** remove shell document listeners on grid disconnect ([#723](https://github.com/OysteinAmundsen/toolbox/issues/723)) ([#876](https://github.com/OysteinAmundsen/toolbox/issues/876)) ([85b952c](https://github.com/OysteinAmundsen/toolbox/commit/85b952c0f31ba0944d80d7f6a9e4809e032197da))
+* **grid:** announce into the grid's own live region, not the select-all label ([#745](https://github.com/OysteinAmundsen/toolbox/issues/745)) ([#880](https://github.com/OysteinAmundsen/toolbox/issues/880)) ([ec7da0a](https://github.com/OysteinAmundsen/toolbox/commit/ec7da0afbbcceb03627d2ebf005f8a7019f98b0c))
+* **grid:** block SVG SMIL javascript URL injection ([#842](https://github.com/OysteinAmundsen/toolbox/issues/842)) ([#884](https://github.com/OysteinAmundsen/toolbox/issues/884)) ([1b1ceed](https://github.com/OysteinAmundsen/toolbox/commit/1b1ceed33697fc39b8225f0f38d0c2e4e199ff3e))
+* **grid:** drop stale PublicGrid tool-panel types and guard shell tree-shaking ([#721](https://github.com/OysteinAmundsen/toolbox/issues/721)) ([#724](https://github.com/OysteinAmundsen/toolbox/issues/724)) ([ab07b53](https://github.com/OysteinAmundsen/toolbox/commit/ab07b53b1cbc168f222e32920a42968afa67021c))
+* **grid:** infer columns when rows arrive after the first render ([#735](https://github.com/OysteinAmundsen/toolbox/issues/735)) ([#877](https://github.com/OysteinAmundsen/toolbox/issues/877)) ([7a94767](https://github.com/OysteinAmundsen/toolbox/commit/7a9476734152a68ef7ee562cdebca59d5ef27376))
+* **grid:** keep single-column ties in source order ([#711](https://github.com/OysteinAmundsen/toolbox/issues/711)) ([#712](https://github.com/OysteinAmundsen/toolbox/issues/712)) ([4d1cdfd](https://github.com/OysteinAmundsen/toolbox/commit/4d1cdfdeaa15e2a54702087075369435bb40af3b))
+* **grid:** let Tab leave the grid at its edges and when empty ([#746](https://github.com/OysteinAmundsen/toolbox/issues/746)) ([#883](https://github.com/OysteinAmundsen/toolbox/issues/883)) ([2ec7a55](https://github.com/OysteinAmundsen/toolbox/commit/2ec7a550d6c5e73f735d2617ba9ec17732c98cab))
+* **grid:** never mutate or freeze source columns during config merge ([#736](https://github.com/OysteinAmundsen/toolbox/issues/736)) ([#878](https://github.com/OysteinAmundsen/toolbox/issues/878)) ([1181b36](https://github.com/OysteinAmundsen/toolbox/commit/1181b3645a56d72ce25149f41ff55f0618a5b3e7))
+* **grid:** never write through a plugin's userConfig on feature re-resolution ([#744](https://github.com/OysteinAmundsen/toolbox/issues/744)) ([#879](https://github.com/OysteinAmundsen/toolbox/issues/879)) ([dbd7a5d](https://github.com/OysteinAmundsen/toolbox/commit/dbd7a5dafe37dbe078bd428c9c804bd30bb79e59))
+
+
+### Performance Improvements
+
+* **grid:** reuse the row model on same-content gridConfig reassignment ([#710](https://github.com/OysteinAmundsen/toolbox/issues/710)) ([#714](https://github.com/OysteinAmundsen/toolbox/issues/714)) ([8f1a725](https://github.com/OysteinAmundsen/toolbox/commit/8f1a725494be6494a6872a271b85fdc8367607a2))
+
 ## [3.12.5](https://github.com/OysteinAmundsen/toolbox/compare/grid-3.12.4...grid-3.12.5) (2026-11-27)
 
 
